@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color: #0d1b2a;
+    color:white;
+    background-image:url('campus.png');
+}
+
+/*NAVBAR */
+nav{
+    display: flex;
+    justify-content: space-between;
+    background: #1b263b;
+    padding: 15px;
+}
+nav ul {
+    display:flex;
+    list-style: none;
+    gap: 20px
+}
+nav ul li {
+    cursor: pointer;
+
+}
+nav ul li:hover{
+    color: #00b4d8;
+}
+
+/* SECTIONS */
+.section{
+    padding:40px;
+    text-align: center;
+}
+
+
+
+.card{
+    background: #1b263b;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    display: inline-block;
+    border-radius: 10px;
+    transition: 0.3s;
+
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    background: #243b55;
+}
+
+/* BUTTON */
+button{
+    padding: 10px 20px;
+    background: #00b4d8;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0077b6;
+}
+
+footer{
+    background: #1b263b;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* CARDS */
+.card{
+    background: #1b263b;
+    margin: 10px;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
